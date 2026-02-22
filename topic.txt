@@ -1,0 +1,282 @@
+🐍 Python na oru programming language
+
+Computer-ku enna panna sollanum nu easy-aa sollra language
+
+English maadhiri readable
+
+Beginner-friendly + powerful
+
+🤖 AI Engineer ku Python yen IMPORTANT?
+
+AI Engineer na nee:
+
+Data read pannuva
+
+ML / DL model build pannuva
+
+Chatbot, AI system create pannuva
+
+API & backend deploy pannuva
+
+👉 Idhellam ellame Python-la thaan nadakkum.
+
+💡 Example (simple)
+name = "Deva"
+print("Hello", name)
+
+Idhu enna solrathu?
+➡️ Computer-kitta:
+“Deva nu peru irukku, hello nu print pannu”
+
+Simple da 👍
+
+🔥 Python la enna panna mudiyum?
+
+📊 Data analysis
+
+🤖 Machine Learning
+
+🧠 Deep Learning
+
+🗣️ Chatbot (ChatGPT maadhiri)
+
+🌐 Web backend (API)
+
+⚙️ Automation
+
+🧠 Why industry Python use pannuthu?
+
+Easy to learn
+
+Ok da mapla python la Evalo conspet irruku da mapla ellam bullet point la kudu patpom vera ethum tharava from basics to advance ithu numpy pandas lam vendam verum python la basic to advance oops varaium irruka concept name mattum first tu kudu
+
+Seri da mapla 👍
+Nee கேட்டது perfect beginner + future AI engineer mindset.
+Ippo verum PYTHON language concepts mattum —
+❌ NumPy
+❌ Pandas
+❌ ML
+❌ DL
+ellam later.
+
+Below BASICS → ADVANCED → OOPS
+👉 concept NAMES mattum (bullet points) 🔥
+
+🐍 PYTHON CONCEPTS LIST
+🔹 BASIC LEVEL
+
+Introduction to Python
+
+Python syntax
+
+Variables
+
+Keywords
+
+Comments
+
+Data Types
+
+Type Casting
+
+Input & Output
+
+Operators
+
+Arithmetic
+
+Relational
+
+Logical
+
+Assignment
+
+Bitwise
+
+Conditional Statements
+
+if
+
+if-else
+
+elif
+
+Looping Statements
+
+for loop
+
+while loop
+
+Loop control
+
+break
+
+continue
+
+pass
+
+🔹 DATA STRUCTURES (CORE PYTHON)
+
+List
+
+Tuple
+
+Set
+
+Dictionary
+
+String
+
+String methods
+
+List methods
+
+Dictionary methods
+
+🔹 FUNCTIONS
+
+Built-in functions
+
+User-defined functions
+
+Function arguments
+
+Positional arguments
+
+Keyword arguments
+
+Default arguments
+
+Variable-length arguments (*args, **kwargs)
+
+Return statement
+
+Recursion
+
+Lambda functions
+
+🔹 ADVANCED PYTHON
+
+List Comprehension
+
+Dictionary Comprehension
+
+Set Comprehension
+
+Generator Expression
+
+Iterators
+
+Generators
+
+Decorators
+
+Closures
+
+map(), filter(), reduce()
+
+zip()
+
+enumerate()
+
+🔹 ERROR HANDLING
+
+Syntax Errors
+
+Runtime Errors
+
+Logical Errors
+
+Exception Handling
+
+try
+
+except
+
+else
+
+finally
+
+Custom Exceptions
+
+🔹 FILE HANDLING
+
+File modes
+
+Reading files
+
+Writing files
+
+Appending files
+
+Working with CSV files
+
+Working with JSON files
+
+🔹 MODULES & PACKAGES
+
+Importing modules
+
+Built-in modules
+
+User-defined modules
+
+Packages
+
+__name__ == "__main__"
+
+🔹 OBJECT ORIENTED PROGRAMMING (OOPS)
+
+Class
+
+Object
+
+Constructor (__init__)
+
+Instance variables
+
+Class variables
+
+Instance methods
+
+Class methods
+
+Static methods
+
+Inheritance
+
+Types of Inheritance
+
+Method Overriding
+
+Polymorphism
+
+Abstraction
+
+Encapsulation
+
+Abstract Base Classes
+
+Interface concept (Python way)
+
+🔹 MEMORY & PERFORMANCE (IMPORTANT FOR AI)
+
+Memory management
+
+Garbage collection
+
+Mutable vs Immutable objects
+
+Shallow copy
+
+Deep copy
+
+🔹 GOOD PRACTICES (ENGINEER LEVEL)
+
+Code readability
+
+PEP 8
+
+Debugging techniques
+
+Writing clean code
